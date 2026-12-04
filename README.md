@@ -169,12 +169,12 @@
 <td width="50%"><img src="Linux_certificate.png" width="100%"><p align="center">Linux Unhatched 結業證書</p></td>
 </tr>
 <tr>
+<td width="50%"><a href="LF_Kubernetes_certificate.pdf"><img src="LF_Kubernetes_certificate.png" width="100%"></a><p align="center">Introduction to Kubernetes（LFS158）</p></td>
+<td width="50%"><a href="LF_DevOps_SRE_certificate.pdf"><img src="LF_DevOps_SRE_certificate.png" width="100%"></a><p align="center">Introduction to DevOps and SRE（LFS162）</p></td>
+</tr>
+<tr>
+<td width="50%"><a href="Claude_AIFluency_certificate.pdf"><img src="Claude_AIFluency_certificate.png" width="100%"></a><p align="center">Claude Academy AI Fluency</p></td>
 <td width="50%" align="center"><img src="OpenAI_AIFoundations_badge.png" width="60%"><p align="center">OpenAI Academy AI Foundations 徽章</p></td>
-<td width="50%"><b>📄 證書 PDF</b><br><br>
-☸️ <a href="LF_Kubernetes_certificate.pdf">Introduction to Kubernetes（LFS158）</a><br><br>
-⚙️ <a href="LF_DevOps_SRE_certificate.pdf">Introduction to DevOps and SRE（LFS162）</a><br><br>
-🤖 <a href="Claude_AIFluency_certificate.pdf">Claude Academy AI Fluency</a>
-</td>
 </tr>
 </table>
 
