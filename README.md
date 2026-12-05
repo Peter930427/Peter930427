@@ -146,11 +146,11 @@
 | 📋 產學合作 | 日月潭觀光旅遊網站內容檢視計畫 — **交通部觀光署正式委託** | 交通部觀光署 | 2025 |
 | 🤖 AI 能力鑑定 | 經濟部產業人才能力鑑定 — **AI應用規劃師初級能力鑑定** | 經濟部 / 工業技術研究院 | 2026.09 |
 | 🐧 Linux 認證 | Linux Unhatched 結業證書 | Cisco Networking Academy / NDG | 2026.08 |
-| ☸️ 雲端原生 | Introduction to Kubernetes（LFS158）結業證書 · [PDF](LF_Kubernetes_certificate.pdf) | The Linux Foundation | 2026.12 |
-| ⚙️ DevOps | Introduction to DevOps and Site Reliability Engineering（LFS162）結業證書 · [PDF](LF_DevOps_SRE_certificate.pdf) | The Linux Foundation | 2026.12 |
-| 🤖 AI 素養 | AI Fluency: Framework and Foundations 課程徽章 · [PDF](Claude_AIFluency_certificate.pdf) | Anthropic Claude Academy | 2026.12 |
+| ☸️ 雲端原生 | Introduction to Kubernetes（LFS158）結業證書 | The Linux Foundation | 2026.12 |
+| ⚙️ DevOps | Introduction to DevOps and Site Reliability Engineering（LFS162）結業證書 | The Linux Foundation | 2026.12 |
+| 🤖 AI 素養 | AI Fluency: Framework and Foundations 課程徽章 | Anthropic Claude Academy | 2026.12 |
 | 🤖 AI 素養 | AI Foundations 課程徽章 | OpenAI Academy | 2026.12 |
-| 🤖 AI 素養 | Apply AI at Work Pathway 結業證書 · [PDF](OpenAI_ApplyAIatWork_certificate.pdf) | OpenAI Academy | 2026.12 |
+| 🤖 AI 素養 | Apply AI at Work Pathway 結業證書 | OpenAI Academy | 2026.12 |
 
 <table>
 <tr>
@@ -170,15 +170,15 @@
 <td width="50%"><img src="Linux_certificate.png" width="100%"><p align="center">Linux Unhatched 結業證書</p></td>
 </tr>
 <tr>
-<td width="50%"><a href="LF_Kubernetes_certificate.pdf"><img src="LF_Kubernetes_certificate.png" width="100%"></a><p align="center">Introduction to Kubernetes（LFS158）</p></td>
-<td width="50%"><a href="LF_DevOps_SRE_certificate.pdf"><img src="LF_DevOps_SRE_certificate.png" width="100%"></a><p align="center">Introduction to DevOps and SRE（LFS162）</p></td>
+<td width="50%"><img src="LF_Kubernetes_certificate.png" width="100%"><p align="center">Introduction to Kubernetes（LFS158）</p></td>
+<td width="50%"><img src="LF_DevOps_SRE_certificate.png" width="100%"><p align="center">Introduction to DevOps and SRE（LFS162）</p></td>
 </tr>
 <tr>
-<td width="50%"><a href="Claude_AIFluency_certificate.pdf"><img src="Claude_AIFluency_certificate.png" width="100%"></a><p align="center">Claude Academy AI Fluency</p></td>
+<td width="50%"><img src="Claude_AIFluency_certificate.png" width="100%"><p align="center">Claude Academy AI Fluency</p></td>
 <td width="50%" align="center"><img src="OpenAI_AIFoundations_badge.png" width="60%"><p align="center">OpenAI Academy AI Foundations 徽章</p></td>
 </tr>
 <tr>
-<td width="50%" colspan="2"><a href="OpenAI_ApplyAIatWork_certificate.pdf"><img src="OpenAI_ApplyAIatWork_certificate.png" width="100%"></a><p align="center">OpenAI Academy Apply AI at Work Pathway</p></td>
+<td width="50%" colspan="2"><img src="OpenAI_ApplyAIatWork_certificate.png" width="100%"><p align="center">OpenAI Academy Apply AI at Work Pathway</p></td>
 </tr>
 </table>
 
