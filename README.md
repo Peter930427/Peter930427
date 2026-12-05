@@ -150,6 +150,7 @@
 | ⚙️ DevOps | Introduction to DevOps and Site Reliability Engineering（LFS162）結業證書 · [PDF](LF_DevOps_SRE_certificate.pdf) | The Linux Foundation | 2026.12 |
 | 🤖 AI 素養 | AI Fluency: Framework and Foundations 課程徽章 · [PDF](Claude_AIFluency_certificate.pdf) | Anthropic Claude Academy | 2026.12 |
 | 🤖 AI 素養 | AI Foundations 課程徽章 | OpenAI Academy | 2026.12 |
+| 🤖 AI 素養 | Apply AI at Work Pathway 結業證書 · [PDF](OpenAI_ApplyAIatWork_certificate.pdf) | OpenAI Academy | 2026.12 |
 
 <table>
 <tr>
@@ -175,6 +176,9 @@
 <tr>
 <td width="50%"><a href="Claude_AIFluency_certificate.pdf"><img src="Claude_AIFluency_certificate.png" width="100%"></a><p align="center">Claude Academy AI Fluency</p></td>
 <td width="50%" align="center"><img src="OpenAI_AIFoundations_badge.png" width="60%"><p align="center">OpenAI Academy AI Foundations 徽章</p></td>
+</tr>
+<tr>
+<td width="50%" colspan="2"><a href="OpenAI_ApplyAIatWork_certificate.pdf"><img src="OpenAI_ApplyAIatWork_certificate.png" width="100%"></a><p align="center">OpenAI Academy Apply AI at Work Pathway</p></td>
 </tr>
 </table>
 
