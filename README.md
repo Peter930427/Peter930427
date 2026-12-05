@@ -144,7 +144,7 @@
 | 🤖 AI 研習 | AI 創意實作：探索南投的廉能未來 結訓證書 | 南投縣政府 | 2025.07 |
 | 🔒 資安培訓 | 教育部先進資通安全實務人才培育計畫 — **2024 中區資安體驗營** | 教育部 / AIS3 CLUB | 2024.10 |
 | 📋 產學合作 | 日月潭觀光旅遊網站內容檢視計畫 — **交通部觀光署正式委託** | 交通部觀光署 | 2025 |
-| 🤖 AI 能力鑑定 | 經濟部產業人才能力鑑定 — **AI應用規劃師初級能力鑑定** | 經濟部 / 工業技術研究院 | 2026.09 |
+| 🤖 AI 能力鑑定 | 經濟部產業人才能力鑑定 — **AI應用規劃師初級能力鑑定** | 經濟部 / 工業技術研究院 | 2026.10 |
 | 🐧 Linux 認證 | Linux Unhatched 結業證書 | Cisco Networking Academy / NDG | 2026.08 |
 | ☸️ 雲端原生 | Introduction to Kubernetes（LFS158）結業證書 | The Linux Foundation | 2026.12 |
 | ⚙️ DevOps | Introduction to DevOps and Site Reliability Engineering（LFS162）結業證書 | The Linux Foundation | 2026.12 |
