@@ -148,6 +148,8 @@
 | 🐧 Linux 認證 | Linux Unhatched 結業證書 | Cisco Networking Academy / NDG | 2026.08 |
 | ☸️ 雲端原生 | Introduction to Kubernetes（LFS158）結業證書 | The Linux Foundation | 2026.12 |
 | ⚙️ DevOps | Introduction to DevOps and Site Reliability Engineering（LFS162）結業證書 | The Linux Foundation | 2026.12 |
+| 🧠 MLOps | Introduction to AI/ML Toolkits with Kubeflow（LFS147）結業證書 | The Linux Foundation | 2026.12 |
+| ☁️ 雲端運算 | AWS Educate Cloud Computing 101 課程徽章 | Amazon Web Services | 2026.12 |
 | 🤖 AI 素養 | AI Fluency: Framework and Foundations 課程徽章 | Anthropic Claude Academy | 2026.12 |
 | 🤖 AI 素養 | AI Foundations 課程徽章 | OpenAI Academy | 2026.12 |
 | 🤖 AI 素養 | Apply AI at Work Pathway 結業證書 | OpenAI Academy | 2026.12 |
@@ -172,6 +174,10 @@
 <tr>
 <td width="50%"><img src="LF_Kubernetes_certificate.png" width="100%"><p align="center">Introduction to Kubernetes（LFS158）</p></td>
 <td width="50%"><img src="LF_DevOps_SRE_certificate.png" width="100%"><p align="center">Introduction to DevOps and SRE（LFS162）</p></td>
+</tr>
+<tr>
+<td width="50%"><img src="LF_Kubeflow_certificate.png" width="100%"><p align="center">Introduction to AI/ML Toolkits with Kubeflow（LFS147）</p></td>
+<td width="50%" align="center"><img src="AWS_CloudComputing101_badge.png" width="60%"><p align="center">AWS Educate Cloud Computing 101 徽章</p></td>
 </tr>
 <tr>
 <td width="50%"><img src="Claude_AIFluency_certificate.png" width="100%"><p align="center">Claude Academy AI Fluency</p></td>
